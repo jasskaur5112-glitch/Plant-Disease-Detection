@@ -10,14 +10,14 @@ from PIL import Image
 from tensorflow.keras.applications.resnet50 import preprocess_input
 
 # Project paths
-PROJECT_PATH = "/content/drive/MyDrive/Plant_Disease_Detection_Project"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 MODEL_PATH = os.path.join(
-    PROJECT_PATH, "Models", "resnet50_plant_disease.keras"
+    BASE_DIR, "resnet50_plant_disease.keras"
 )
 
 CLASS_PATH = os.path.join(
-    PROJECT_PATH, "Models", "class_names.json"
+    BASE_DIR, "class_names.json"
 )
 
 # Load model and classes
